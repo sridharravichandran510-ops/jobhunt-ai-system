@@ -1,0 +1,7 @@
+data/
+reports/
+*.db
+*.db-wal
+*.db-shm
+.jobhunt/
+__pycache__/

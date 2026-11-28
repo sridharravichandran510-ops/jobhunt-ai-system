@@ -1,0 +1,107 @@
+{
+  "_about": "Screening rules for jh. Edit, then run: jh selftest && jh screen. Regexes are case-insensitive.",
+  "keywords_reed": [
+    "graduate-engineer",
+    "graduate-mechanical-engineer",
+    "graduate-design-engineer",
+    "junior-design-engineer",
+    "junior-mechanical-engineer",
+    "trainee-engineer",
+    "trainee-technician",
+    "cad-technician",
+    "cad-designer",
+    "design-technician",
+    "3d-printing",
+    "additive-manufacturing",
+    "prototype-technician",
+    "product-design-engineer",
+    "manufacturing-technician",
+    "engineering-technician",
+    "test-technician",
+    "quality-inspector",
+    "workshop-technician",
+    "model-maker",
+    "mechanical-technician",
+    "development-engineer"
+  ],
+  "keywords_linkedin": [
+    "graduate mechanical engineer",
+    "graduate design engineer",
+    "junior design engineer",
+    "junior mechanical engineer",
+    "trainee engineer",
+    "CAD technician",
+    "design technician",
+    "3D printing",
+    "additive manufacturing",
+    "prototype technician",
+    "product design engineer",
+    "manufacturing technician",
+    "engineering technician",
+    "test technician",
+    "workshop technician",
+    "quality inspector"
+  ],
+  "title_must": "(graduate|junior|trainee|entry[- ]level|associate)\\s.*(engineer|technician|designer|draughts|inspector)|\\b(cad|design|mechanical|manufacturing|production|prototype|prototyping|test|quality|r&d|development|workshop|engineering|composite|assembly|3d print\\w*|additive manufacturing|product)\\s+(engineer|technician|designer|inspector|operator|laminator|assistant)|\\b(product design engineer|design engineer|mechanical engineer|manufacturing engineer|process engineer|model maker|3d print\\w* (technician|operator)|cad technician|cad designer|design technician|quality inspector|graduate engineer|ktp associate)\\b",
+  "title_block": "senior|\\blead\\b|principal|manager|head of|director|chief|electric|hvac|plumb|\\bgas\\b|civil|structural|software|developer|\\bit\\b|data|cyber|network|telecom|sales|account|recruitment consultant|surveyor|estimat|architect|\\bbim\\b|revit|tekla|m&e|mep|building services|vehicle|mechanic\\b|hgv|driver|mot\\b|panel technician|prep technician|pest|hygiene|cleaner|nurse|care|teacher|lecturer|tutor|chef|penetration|helpdesk|it support|field service|service engineer|service technician|maintenance engineer|multi[- ]?skilled|electrician|welder|fabricator|cnc programmer|machinist|setter|laboratory|lab technician|chemist|scientist|pharmac|histolog|microbiolog|apprentice|placement student|intern\\b|year in industry|2027|2028|staff\\b|devops|\\bfire\\b|alarm|executive|interaction|\\bmet\\b|diagnostic|research associate|research fellow|cable|\\bai\\b|backend|full stack|frontend|ux|ui\\b|\\bcfd\\b|solar|wind|water|nuclear|rail|aviation|aircraft|instrument|embedded|electronic|firmware|pcb|hydrogen|subsea|offshore|oil|gas\\b|asbestos|traffic|highway|plant technician|operative\\b|process operative|bakery|food|dairy",
+  "hard_skip": {
+    "experience_2plus": "(minimum|at least|min\\.?|over|\\b)\\s*(of\\s*)?([2-9]|1[0-9])\\s*\\+?\\s*(-\\s*\\d+\\s*)?(years|yrs)['\u2019]?\\s*(of\\s*)?(relevant\\s*|proven\\s*|industry\\s*|post[- ]qualification\\s*|hands[- ]on\\s*|practical\\s*|commercial\\s*|previous\\s*)?(experience|exp\\b)",
+    "licence_essential": "(full|valid|clean)\\s+(uk\\s+)?driving licen[cs]e\\s+(is\\s+)?(essential|required|a must|mandatory)|must (hold|have) a (full|valid|clean) (uk )?driving licen[cs]e|own transport (is )?(essential|required)",
+    "clearance": "\\b(sc|dv)\\s+clear|security clearance (is )?(required|essential)|eligible (for|to obtain) (sc|dv|security)|sole british|british (citizen|national)s? only|uk nationals? only|export control",
+    "chartered": "chartered (engineer|status)\\s*(is )?(required|essential)|\\bceng\\b (required|essential)",
+    "wrong_field": "\\bhvac\\b|building services|mechanical,? electrical and plumbing|\\bmep\\b design|wastewater|water and waste|water industry|amp8|utilities (sector|infrastructure)|electroplating|electrolytes|civil engineering (projects|schemes)|fire alarm|lift industry"
+  },
+  "fit_plus": {
+    "am_3dprint": [
+      "3d print\\w*",
+      "additive manufacturing",
+      "\\bfdm\\b",
+      "\\bsls\\b",
+      "prototyp\\w*",
+      "rapid prototyping",
+      "lattice"
+    ],
+    "cad": [
+      "fusion 360",
+      "solidworks",
+      "autocad",
+      "\\bcad\\b",
+      "3d model\\w*",
+      "engineering drawings?"
+    ],
+    "design": [
+      "product design",
+      "design engineer",
+      "new product",
+      "\\bnpd\\b",
+      "\\br&d\\b"
+    ],
+    "manufacturing": [
+      "manufactur\\w*",
+      "\\bassembly\\b",
+      "workshop",
+      "fabricat\\w*",
+      "\\bcnc\\b",
+      "pfmea"
+    ],
+    "quality_test": [
+      "\\binspection\\b",
+      "quality control",
+      "\\btesting\\b",
+      "metrology",
+      "calibration"
+    ],
+    "entry": [
+      "\\bgraduate\\b",
+      "\\bjunior\\b",
+      "\\btrainee\\b",
+      "full training",
+      "training (is )?provided",
+      "no experience",
+      "entry[- ]level",
+      "recent graduate"
+    ]
+  },
+  "nw_regex": "Manchester|Lancashire|Merseyside|Cheshire|Cumbria|Liverpool|Warrington|Bolton|Wigan|Stockport|Oldham|Rochdale|Preston|Blackburn|Burnley|Chester\\b|Crewe|Salford|Trafford|\\bBury\\b|Lancaster|Blackpool|Widnes|Runcorn|Macclesfield|Wirral|Knutsford|Ormskirk|Burscough|Altrincham|St Helens|Leigh|Chorley|Skelmersdale|Northwich|Winsford",
+  "agency_regex": "recruit|resourc|personnel|talent|staffing|appointments|selection|search|consult|ernest gordon|rise technical|hays|adecco|reed\\b|morson|randstad|manpower|pertemps|kelly|gi group|blackfox|4square|bennett|owen daniels|tiptopjob|jonathan lee|employment"
+}
